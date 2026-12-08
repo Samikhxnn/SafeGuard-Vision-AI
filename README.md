@@ -7,7 +7,7 @@ SafeGuard Vision AI is a computer vision-based industrial safety monitoring syst
 
 <!-- Add your dashboard screenshot below -->
 
-![SafeGuard Vision AI Dashboard](assets/demo.png)
+![SafeGuard Vision AI Dashboard](demo/ui_ss.png)
 
 ## ✨ Features
 
